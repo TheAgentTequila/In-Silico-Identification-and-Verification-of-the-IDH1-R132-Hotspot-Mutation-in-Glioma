@@ -1,0 +1,6 @@
+accession,protein_change,cdna_change,classification,conditions,submission_count,in_silico_verified
+VCV000375891,R132C,c.394C>T,Pathogenic/Likely pathogenic; Oncogenic; Tier I - Strong,Acute myeloid leukemia; Enchondromatosis; Glioma susceptibility 1; Juvenile type testicular granulosa cell tumor; Maffucci syndrome; Neoplasm,15,True
+VCV000156444,R132H,c.395G>A,Pathogenic/Likely pathogenic; Oncogenic; Tier I - Strong,Acute myeloid leukemia with NPM1 somatic mutations; Astrocytoma IDH-mutant; Enchondromatosis; Glioma susceptibility 1; Metaphyseal chondromatosis; Metaphyseal chondromatosis with D-2-hydroxyglutaric aciduria; Neoplasm; Oligodendroglioma,14,True
+VCV003764951,R132G,c.394C>G,Oncogenic; Tier I - Strong,Astrocytoma IDH-mutant; Neoplasm,6,True
+VCV000375893,R132S,c.394C>A,Pathogenic; Oncogenic; Tier II - Potential,Medulloblastoma SHH activated; Neoplasm,6,True
+VCV000375889,R132L,c.395G>T,Pathogenic; Oncogenic; Tier I - Strong,Astrocytoma IDH-mutant; Neoplasm,3,True

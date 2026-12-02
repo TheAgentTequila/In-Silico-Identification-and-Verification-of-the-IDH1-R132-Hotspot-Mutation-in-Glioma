@@ -1,0 +1,7 @@
+accession,description,reverse_complement,alignment_score,covers_codon_132,codon_132_ref_aa,codon_132_isolate_aa,mutation,known_hotspot_mutation
+ON022875.1,"ON022875.1 Homo sapiens cell line HCT116 isocitrate dehydrogenase (IDH1) gene, exon 4 and partial cds",False,82.5,True,R,R,,False
+ON022874.1,"ON022874.1 Homo sapiens cell line H460 isocitrate dehydrogenase (IDH1) gene, exon 4 and partial cds",False,137.0,True,R,R,,False
+ON022873.1,"ON022873.1 Homo sapiens cell line PANC-1 isocitrate dehydrogenase (IDH1) gene, exon 4 and partial cds",False,207.0,True,R,R,,False
+ON022872.1,"ON022872.1 Homo sapiens cell line Mia PaCa-2 isocitrate dehydrogenase (IDH1) gene, exon 4 and partial cds",False,205.0,True,R,R,,False
+DQ403082.1,"DQ403082.1 Homo sapiens isocitrate dehydrogenase 1 (IDH1) mRNA, partial cds",False,2226.0,True,R,R,,False
+AF197566.1,"AF197566.1 Homo sapiens NADP+-specific isocitrate dehydrogenase (IDH1) gene, partial cds",False,512.0,False,R,,,False
